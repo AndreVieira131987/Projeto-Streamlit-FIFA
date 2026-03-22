@@ -19,14 +19,14 @@ if btn:
     webbrowser.open_new_tab("https://www.kaggle.com/datasets/bryanb/fifa-player-stats-database")
 
 st.markdown("""
-⚽ **Dashboard Interativo:** Evolução FIFA (17-23)
+⚽ **Dashboard Interativo:** FIFA 23
 
 Bem-vindo ao portal de análise de dados da franquia FIFA! Este projeto transforma números brutos em insights visuais sobre a evolução do futebol virtual ao longo de sete edições.
 
 ---
 
 ### 📊 Sobre o Dataset
-Este painel utiliza dados abrangentes que cobrem desde o **FIFA 17 até o FIFA 23**, permitindo uma análise histórica precisa.
+Este painel utiliza dados do FIFA 23.
 
 * **Alcance:** Mais de 17.000 jogadores únicos catalogados.
 * **Profundidade:** Mais de 60 colunas de dados, incluindo informações gerais, valores de mercado e todos os KPIs (*Key Performance Indicators*) técnicos que o jogo oferece.
